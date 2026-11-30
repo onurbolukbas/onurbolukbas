@@ -1,20 +1,14 @@
 <h1 align="center">Hi 👋, I'm Onur</h1>
-<h3 align="center">A Software Developer from Istanbul/Turkey</h3>
+<h3 align="center">A Senior Software Developer from Istanbul/Turkey</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=onurbolukbas&theme=dracula" alt="onurbolukbas" /></a> </p>
-
-- 📝 I regularly write articles on [My Medium Page](https://medium.com/@onurbolukbas) 
-
-- 📝 My [Instagram page](https://www.instagram.com/kod_evreni/)
+- 📝 [My Medium Page](https://medium.com/@onurbolukbas) 
 
 - 📫 How to reach me **onurbolukbas7@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/onurblkbs" target="blank"><img align="center" src="https://velanovascular.com/wp-content/uploads/2020/06/LinkedIn.png" alt="onurbolukbas" height="30" width="30" /></a>
-<a href="https://instagram.com/kod_evreni" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Instagram_logo_2016.svg/1200px-Instagram_logo_2016.svg.png" alt="onurbolukbas" height="30" width="30" /></a>
-<a href="https://medium.com/@onurbolukbas" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/medium.svg" alt="@onurbolukbas" height="30" width="40" /></a>
- <a href="https://stackoverflow.com/users/story/15672879" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Stack_Overflow_icon.svg/768px-Stack_Overflow_icon.svg.png" alt="12544106" height="45" width="45" /></a>
+<a href="https://linkedin.com/in/onurblkbs" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" alt="onurbolukbas" height="30" width="30" /></a>
+<a href="https://medium.com/@onurbolukbas" target="blank"><img align="center" src="https://www.svgrepo.com/show/354057/medium-icon.svg" alt="@onurbolukbas" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Technologies:</h3>
