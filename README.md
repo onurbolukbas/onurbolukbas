@@ -14,3 +14,5 @@
 <div>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=onurbolukbas" alt="onurbolukbas" /> </p>
  </div>
+
+<p align="center"><img src="https://github-stats-extended.vercel.app/api/top-langs?username=onurbolukbas&layout=compact&theme=radical&langs_count=8" alt="Most used languages" /></p>
