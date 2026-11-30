@@ -34,6 +34,14 @@
 ![github copilot badge](https://img.shields.io/badge/GitHub_Copilot-black?logo=githubcopilot)
 ![bash badge](https://img.shields.io/badge/Bash-00000f?style=flat&logo=gnu-bash)
 ![git badge](https://img.shields.io/badge/Git-00000f?style=flat&logo=git)
+![react badge](https://img.shields.io/badge/React-00000f?style=flat&logo=react)
+![vuedotjs badge](https://img.shields.io/badge/Vue.js-00000f?style=flat&logo=vuedotjs)
+![postgresql badge](https://img.shields.io/badge/PostgreSQL-00000f?style=flat&logo=postgresql)
+![mysql badge](https://img.shields.io/badge/MySQL-00000f?style=flat&logo=mysql)
+![grafana badge](https://img.shields.io/badge/Grafana-00000f?style=flat&logo=grafana)
+![prometheus badge](https://img.shields.io/badge/Prometheus-00000f?style=flat&logo=prometheus)
+![opentelemetry badge](https://img.shields.io/badge/OpenTelemetry-00000f?style=flat&logo=opentelemetry)
+![vercel badge](https://img.shields.io/badge/Vercel-00000f?style=flat&logo=vercel)
 
 ![onurbolukbas](https://komarev.com/ghpvc/?username=onurbolukbas)
 
