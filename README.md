@@ -5,7 +5,7 @@
 - [My Medium Page](https://medium.com/@onurbolukbas)
 - Connect with me on [LinkedIn](https://linkedin.com/in/onurblkbs)
 
-- ## 🛠️ Technologies & Tools
+### 🛠️ Technologies & Tools
 ![dotnet badge](https://img.shields.io/badge/.Net-black?logo=dotnet)
 ![python badge](https://img.shields.io/badge/Python-00000f?style=flat&logo=python)
 ![bash badge](https://img.shields.io/badge/Bash-00000f?style=flat&logo=gnu-bash)
